@@ -14,4 +14,11 @@ https://docs.google.com/spreadsheets/d/1gPPTeq6Gx3HKm4mnAwcAl2VFIzOqLgQp/edit?us
 Git branching strategy: 
 Gitflow Workflow
 
-Definition of Done:
+Definition of Done: 
+- codice senza errori
+- codice documentato
+- codice commentato
+- codice testato in ogni sua funzione
+- codice revisionato dagli altri membri del gruppo
+- codice merged e committed
+
