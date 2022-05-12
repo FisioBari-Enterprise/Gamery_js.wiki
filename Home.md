@@ -5,8 +5,13 @@ Team members:
 * MarcoBaricchio - Marco Baricchio
 * JacopoPrescia12 - Jacopo Prescianotto
 
-[Sprint backlog spreadsheet](https://docs.google.com/spreadsheets/d/1gPPTeq6Gx3HKm4mnAwcAl2VFIzOqLgQp/edit?usp=sharing&ouid=107567994703521495534&rtpof=true&sd=true)
+Project Backlog:
+https://docs.google.com/document/d/1ZAJY0papB6ITMnjgudJUHMCrmhGlS7ZzsaW6rzcp7Ow/edit?usp=sharing
 
-Git branching strategy: Gitflow Workflow
+Sprint backlog spreadsheet:
+https://docs.google.com/spreadsheets/d/1gPPTeq6Gx3HKm4mnAwcAl2VFIzOqLgQp/edit?usp=sharing&ouid=107567994703521495534&rtpof=true&sd=true
+
+Git branching strategy: 
+Gitflow Workflow
 
 Definition of Done:
