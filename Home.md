@@ -1,6 +1,7 @@
 SEZIONE INTRODUTTIVA
 
 Team Members
+
 Leonardo Lazzarin		211293		LazzaFisio		leonardo.lazzarin@studenti.unitn.it
 Marco Baricchio		        208967	        MarcoBaricchio	        marco.baricchio@studenti.unitn.it
 Jacopo Prescianotto 		209461	        JacopoPrescia12	        jacopo.prescianotto@studenti.unitn.it
