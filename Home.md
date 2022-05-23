@@ -9,7 +9,6 @@ Marco Baricchio		        208967	        MarcoBaricchio	        marco.baricchio@s
 Jacopo Prescianotto 		209461	        JacopoPrescia12	        jacopo.prescianotto@studenti.unitn.it
 
 Project idea
-
 Un’applicazione che consente di tenere allenata la memoria nella forma di un gioco simile al Memory, tramite la memorizzazione di parole. 
 Ad ogni livello viene proposta all’utente una lista di parole, visibili a schermo per un tempo limitato. Lui deve tentare di memorizzarne il più possibile e successivamente riscriverle. Se scrive correttamente tutte le parole passa al livello successivo. La lunghezza della lista di parole e il tempo a disposizione dell’utente per la memorizzazione aumentano progressivamente con l’avanzamento dei livelli. Ogni parola memorizzata e inserita correttamente corrisponde a un punteggio proporzionale al numero di caratteri da cui è composta. Quando si fallisce il superamento di un livello la partita termina e il punteggio finale corrisponde alla somma progressiva dei punteggi ottenuti nei livelli superati, e in aggiunta il punteggio dato dalle eventuali parole corrette inserite nel livello non superato.
 
