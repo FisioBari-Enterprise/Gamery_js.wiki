@@ -44,14 +44,13 @@ Product backlog
 https://docs.google.com/document/d/1ZAJY0papB6ITMnjgudJUHMCrmhGlS7ZzsaW6rzcp7Ow/edit?usp=sharing
 
 
-Definizione di “Done” 
-
-codice senza errori
-codice documentato
-codice commentato
-codice testato in ogni sua funzione
-codice revisionato dagli altri membri del gruppo
-codice merged e committed
+# Definizione di “Done” 
+* codice senza errori
+* codice documentato
+* codice commentato
+* codice testato in ogni sua funzione
+* codice revisionato dagli altri membri del gruppo
+* codice merged e committed
 
 
 SEZIONE SPRINT #1
