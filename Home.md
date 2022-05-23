@@ -1,4 +1,4 @@
-# SEZIONE INTRODUTTIVA
+## SEZIONE INTRODUTTIVA
 
 ### Team Members
 Leonardo Lazzarin		211293		LazzaFisio		leonardo.lazzarin@studenti.unitn.it
@@ -46,7 +46,7 @@ https://docs.google.com/document/d/1ZAJY0papB6ITMnjgudJUHMCrmhGlS7ZzsaW6rzcp7Ow/
 * codice merged e committed
 
 
-# SEZIONE SPRINT #1
+## SEZIONE SPRINT #1
 
 ### Goal
 Implementare i servizi principali delle API, in modo da fornire una versione base della web app, fruibile anche se ancora incompleta. Il nostro obiettivo era implementare degli endpoint per gioco, home, login e registrazione, con le relative pagine nella web app, dando la possibilità all’utente di giocare sia in modalità anonima che loggandosi al proprio profilo.
