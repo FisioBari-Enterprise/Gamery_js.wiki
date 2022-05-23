@@ -19,6 +19,9 @@ https://github.com/FisioBari-Enterprise/Gamery_js.git
 ### Documentazione
 https://web-gamery.herokuapp.com/api-docs/
 
+### Heroku
+https://web-gamery.herokuapp.com/
+
 
 ## SEZIONE GENERALE
 
