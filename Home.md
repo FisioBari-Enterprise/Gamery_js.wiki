@@ -89,7 +89,7 @@ Nel meeting abbiamo stabilito che avremmo cominciato dai servizi più strettamen
 https://docs.google.com/spreadsheets/d/1-YtDYYSRMbYqHEl5qYCedAKT5pkc6Nvmq_PbQyTqbaY/edit?usp=sharing
 
 ### Sprint #2 Backlog
-https://docs.google.com/spreadsheets/d/1gPPTeq6Gx3HKm4mnAwcAl2VFIzOqLgQp/edit?usp=sharing&ouid=109443687433953989983&rtpof=true&sd=true
+https://docs.google.com/spreadsheets/d/1easNI34B0Gx_yf3Ysq9AqJ5HnV3WtNNaw1YUMK-ZgUs/edit?usp=sharing
 
 ### Sprint review
 La versione finale dell’applicazione comprende la quasi totalità delle features che ci eravamo prefigurati. Oltre agli aspetti di gioco presenti nella demo consegnata al termine dello Sprint #1, abbiamo implementato con successo il salvataggio e la visualizzazione dei dati delle partite giocate, delle statistiche complessive di gioco e della classifica globale e locale dei migliori punteggi. Negli ultimi giorni disponibili siamo riusciti a implementare il dialog per la visualizzazione e modifica delle impostazioni e quello per la modifica della nazione di origine dell’utente, con la visualizzazione di tutte le nazioni disponibili con la relativa bandiera.
