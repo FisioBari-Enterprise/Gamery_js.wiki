@@ -14,7 +14,7 @@ Ad ogni livello viene proposta all’utente una lista di parole, visibili a sche
 
 
 ### Github repository 
-https://github.com/FisioBari-Enterprise/Gamery_js.git
+https://github.com/FisioBari-Enterprise/Gamery_js
 
 ### Documentazione 
 https://web-gamery.herokuapp.com/api-docs/
