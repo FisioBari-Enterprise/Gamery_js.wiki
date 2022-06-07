@@ -104,7 +104,7 @@ Lo sprint è stato svolto in maniera efficiente e coerente rispetto alle aspetta
 ## SEZIONE FINALE
 
 ### Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
-
+![image not found](https://drive.google.com/file/d/1zplF4FrA6d7N8L7KLSeiD-fWMjwENre5/view?usp=sharing)
 
 ### Conclusioni
 Il prodotto finale ha soddisfatto le nostre aspettative e previsioni. Il gruppo ha lavorato in maniera coesa e collaborativa e tutti hanno contribuito a ogni parte del progetto. Si è lavorato in modo individuale, in chiamata a distanza e, quando possibile, insieme in presenza. Quest’ultimo metodo di lavoro è stato il più fruttuoso: lavorare in compresenza stimola la produttività e permette di complementare l’uno le conoscenze dell’altro. L’esperienza è stata utile per comprendere le dinamiche di lavoro di un progetto, oltre che per fare pratica con gli aspetti tecnici dei linguaggi e dei framework utilizzati.
