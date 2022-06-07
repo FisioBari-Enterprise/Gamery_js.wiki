@@ -71,35 +71,42 @@ Nel complesso lo sprint è stato svolto in maniera scorrevole senza particolari 
 
 ## SEZIONE SPRINT #2
 
-# Goal
+### Goal
 Implementare i servizi delle API che erano rimasti esclusi dallo Sprint #1 per motivi di tempo, con l’obiettivo di ottenere una versione completa e funzionante dell’applicazione. Sono stati inclusi gli ultimi servizi strettamente funzionali al gioco:
-Aggiunta di un bottone per saltare il tempo rimanente nella fase di memorizzazione e nella fase di inserimento delle parole
-Possibilità di resettare la password tramite l’indirizzo email collegato all’account
+* Aggiunta di un bottone per saltare il tempo rimanente nella fase di memorizzazione e nella fase di inserimento delle parole
+* Possibilità di resettare la password tramite l’indirizzo email collegato all’account;
 e servizi ulteriori che rendono l’applicazione più godibile e interessante:
-Selezione di una nazione di origine collegata al proprio account
-Salvataggio delle statistiche totali e relative alle singole partite precedenti dell’utente: partite terminate, punti realizzati e singoli round giocati con le rispettive parole inserite correttamente e parole sbagliate
-Salvataggio e visualizzazione delle classifiche, disponibili in modalità locale (classifica relativa alla nazione di origine selezionata) e in modalità globale (classifica comprendente i giocatori di tutte le nazioni)
-Possibilità di modificare alcune impostazioni: dimensione del font con cui compaiono le parole da memorizzare a schermo, volume del gioco e sound on/off
- Il nostro obiettivo era completare gli endpoint per il gioco e il servizio di recupero password e successivamente implementare le funzionalità aggiuntive compatibilmente con il tempo disponibile.
-Sprint Planning
-Nel meeting abbiamo stabilito che avremmo cominciato dai servizi più strettamente funzionali all’applicazione, in particolare dalla creazione del servizio per il recupero password, che avevamo incluso nel Backlog dello Sprint #1 ma non eravamo riusciti a implementare. Successivamente ci saremmo dedicati ai dati di gioco, ossia classifica e statistiche, e infine a servizi di personalizzazione dell’esperienza di gioco per l’utente, ossia impostazioni e preferenze. 
-Test cases
+* Selezione di una nazione di origine collegata al proprio account
+* Salvataggio delle statistiche totali e relative alle singole partite precedenti dell’utente: partite terminate, punti realizzati e singoli round giocati con le rispettive parole inserite correttamente e parole sbagliate
+* Salvataggio e visualizzazione delle classifiche, disponibili in modalità locale (classifica relativa alla nazione di origine selezionata) e in modalità globale (classifica comprendente i giocatori di tutte le nazioni)
+* Possibilità di modificare alcune impostazioni: dimensione del font con cui compaiono le parole da memorizzare a schermo, volume del gioco e sound on/off
+Il nostro obiettivo era completare gli endpoint per il gioco e il servizio di recupero password e successivamente implementare le funzionalità aggiuntive compatibilmente con il tempo disponibile.
+
+### Sprint Planning
+Nel meeting abbiamo stabilito che avremmo cominciato dai servizi più strettamente funzionali all’applicazione, in particolare dalla creazione del servizio per il recupero password, che avevamo incluso nel Backlog dello Sprint #1 ma non eravamo riusciti a implementare. Successivamente ci saremmo dedicati ai dati di gioco, ossia classifica e statistiche, e infine a servizi di personalizzazione dell’esperienza di gioco per l’utente, ossia impostazioni e preferenze.
+ 
+### Test cases
 https://docs.google.com/spreadsheets/d/1-YtDYYSRMbYqHEl5qYCedAKT5pkc6Nvmq_PbQyTqbaY/edit?usp=sharing
-Sprint #2 Backlog
+
+### Sprint #2 Backlog
 https://docs.google.com/spreadsheets/d/1gPPTeq6Gx3HKm4mnAwcAl2VFIzOqLgQp/edit?usp=sharing&ouid=109443687433953989983&rtpof=true&sd=true
-Sprint review
+
+### Sprint review
 La versione finale dell’applicazione comprende la quasi totalità delle features che ci eravamo prefigurati. Oltre agli aspetti di gioco presenti nella demo consegnata al termine dello Sprint #1, abbiamo implementato con successo il salvataggio e la visualizzazione dei dati delle partite giocate, delle statistiche complessive di gioco e della classifica globale e locale dei migliori punteggi. Negli ultimi giorni disponibili siamo riusciti a implementare il dialog per la visualizzazione e modifica delle impostazioni e quello per la modifica della nazione di origine dell’utente, con la visualizzazione di tutte le nazioni disponibili con la relativa bandiera.
 Abbiamo poi implementato i test per verificare il corretto funzionamento degli endpoint senza riscontrare particolari problemi. Abbiamo infine controllato e terminato di integrare la documentazione relativa alle API.
-Product backlog refinement
+
+### Product backlog refinement
 Per il product backlog non sono state applicate variazioni rispetto a quanto previsto nel progetto iniziale, che si è rivelato adeguatamente definito e approfondito nell’analisi delle funzionalità richieste.
-Sprint retrospective
+
+### Sprint retrospective
 Lo sprint è stato svolto in maniera efficiente e coerente rispetto alle aspettative per quanto riguarda il prodotto finale e la divisione del lavoro. La stima dei tempi e del carico di lavoro richiesto dai singoli task si è dimostrata attendibile nella maggior parte dei casi; alcuni dei task relativi alle funzionalità accessorie, come classifica e impostazioni, hanno richiesto più tempo di quello previsto. Questo sfasamento ci ha costretti a “sprintare” negli ultimi giorni per concludere tutto e a tralasciare l’implementazione delle preferenze per l’utente, fatta eccezione per la possibilità di cambiare la nazione di origine.
  
-SEZIONE FINALE
-Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+## SEZIONE FINALE
+
+### Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
 
 
-Conclusioni
+### Conclusioni
 Il prodotto finale ha soddisfatto le nostre aspettative e previsioni. Il gruppo ha lavorato in maniera coesa e collaborativa e tutti hanno contribuito a ogni parte del progetto. Si è lavorato in modo individuale, in chiamata a distanza e, quando possibile, insieme in presenza. Quest’ultimo metodo di lavoro è stato il più fruttuoso: lavorare in compresenza stimola la produttività e permette di complementare l’uno le conoscenze dell’altro. L’esperienza è stata utile per comprendere le dinamiche di lavoro di un progetto, oltre che per fare pratica con gli aspetti tecnici dei linguaggi e dei framework utilizzati.
 
 
